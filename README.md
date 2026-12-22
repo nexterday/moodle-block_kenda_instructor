@@ -1,0 +1,66 @@
+# Kenda teacher
+
+A block for Moodle with the teachers of a course, their office hours and a way to write to them. It belongs to the
+[Kenda theme](https://github.com/Nexterday/moodle-theme_kenda) and works with other themes, too. A hobby project, inspired by
+watching a little kid navigate a Moodle LMS.
+
+**Status:** development version 0.1.0, not ready for production.
+
+![The block Your teachers](docs/screenshots/block.png)
+
+## What it does
+
+- **Who teaches.** Name and picture of up to five people who can see all grades of the course. In courses with separate groups,
+  students only see those of their groups.
+- **When to reach them.** A text with the office hours, in the settings of the block.
+- **A short way.** A button to write a message, and a mark for people who are online.
+
+The block respects the settings of the site: without messaging there is no button, and nobody is shown as online if the last access
+is hidden or if a person hides from others.
+
+## Requirements
+
+- Moodle 5.0 to 5.3
+- PHP 8.2 or later, as required by your Moodle version
+- The Kenda theme (`theme_kenda`) and its companion plugin (`local_kenda`) have to be installed. The theme does not have to be
+  in use.
+
+## Installation
+
+1. Install the Kenda theme and `local_kenda`.
+2. Copy this plugin to `blocks/kenda_instructor` (`public/blocks/kenda_instructor` in Moodle 5.1 and later).
+3. Open **Site administration > Notifications** and follow the steps.
+
+## Using the block
+
+The block can be added to courses and activities, once on each page.
+
+| Setting | What it changes |
+| --- | --- |
+| Office hours | Text for everybody who can see the block |
+| Number of teachers | From one to five |
+
+## Capabilities
+
+| Capability | Allows to | Default roles |
+| --- | --- | --- |
+| `block/kenda_instructor:addinstance` | Add the block to a page | Teacher, manager |
+
+## Privacy
+
+The block does not store data about people. Office hours are part of the settings of the block and of backups of the course.
+
+## Limitations
+
+- All teachers of a course share one text with office hours.
+- Teachers do not see themselves in the list.
+
+## Contributing and support
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SUPPORT.md](SUPPORT.md). Report security problems as described in
+[SECURITY.md](SECURITY.md).
+
+## License
+
+Copyright 2026 [Nexterday](https://github.com/Nexterday). GNU GPL v3 or later, see [LICENSE](LICENSE).
+Use at your own risk.

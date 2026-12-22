@@ -1,0 +1,28 @@
+.block-kenda-instructor-person {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.block-kenda-instructor-person > div {
+    display: grid;
+    gap: 0.25rem;
+    justify-items: start;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.block-kenda-instructor-online {
+    font-size: 0.875rem;
+}
+
+.block-kenda-instructor-online::before {
+    display: inline-block;
+    width: 0.625rem;
+    height: 0.625rem;
+    margin-inline-end: 0.375rem;
+    content: "";
+    background-color: var(--bs-success);
+    border-radius: 50%;
+}
