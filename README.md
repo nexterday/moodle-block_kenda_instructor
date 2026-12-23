@@ -4,6 +4,14 @@ A block for Moodle with the teachers of a course, their office hours and a way t
 [Kenda theme](https://github.com/Nexterday/moodle-theme_kenda) and was also tested with Boost. A hobby project, inspired by
 watching a little kid navigate a Moodle LMS.
 
+> [!IMPORTANT]
+> **Part of Kenda.** This block needs the theme and the engine. The other blocks are optional:
+>
+> - **[Kenda theme](https://github.com/nexterday/moodle-theme_kenda)** (`theme_kenda`), required: the look, the dashboard, courses and navigation
+> - **[Kenda engine](https://github.com/nexterday/moodle-local_kenda)** (`local_kenda`), required: presets for kids, school, university, training, enterprise and medicine, the Studio, your own links, the inbox and the overviews for teaching and administration
+> - **[Next step](https://github.com/nexterday/moodle-block_kenda_nextup)** (`block_kenda_nextup`): a block with what comes next in a course
+> - **[Quick links](https://github.com/nexterday/moodle-block_kenda_vault)** (`block_kenda_vault`): a block with links and icons
+
 **Status:** development version 0.1.0, not ready for production.
 
 ![The block Your teachers](docs/screenshots/block.png)
