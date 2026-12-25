@@ -5,6 +5,11 @@
     margin-bottom: 1rem;
 }
 
+/* The picture stays round beside a long name. */
+.block-kenda-instructor-person > :not(div) {
+    flex-shrink: 0;
+}
+
 .block-kenda-instructor-person > div {
     display: grid;
     gap: 0.25rem;

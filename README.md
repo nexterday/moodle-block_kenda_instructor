@@ -12,7 +12,7 @@ watching a little kid navigate a Moodle LMS.
 > - **[Next step](https://github.com/nexterday/moodle-block_kenda_nextup)** (`block_kenda_nextup`): a block with what comes next in a course
 > - **[Quick links](https://github.com/nexterday/moodle-block_kenda_vault)** (`block_kenda_vault`): a block with links and icons
 
-**Status:** development version 0.1.0, not ready for production.
+**Status:** development version 0.1.1, not ready for production.
 
 ![The block Your teachers](docs/screenshots/block.png)
 
