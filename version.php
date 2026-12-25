@@ -26,11 +26,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'block_kenda_instructor';
-$plugin->version = 2026122301;
+$plugin->version = 2026122500;
 $plugin->requires = 2025041400; // Moodle 5.0.
 $plugin->supported = [500, 503];
 $plugin->maturity = MATURITY_ALPHA;
-$plugin->release = '0.1.0';
+$plugin->release = '0.1.1';
 $plugin->dependencies = [
     'local_kenda' => 2026122206,
     'theme_kenda' => 2026122208,
