@@ -35,16 +35,25 @@ is hidden or if a person hides from others.
 
 ## Tested with
 
-On 23 December 2026, with automatic tests. "Not tested" does not mean that it fails, only that nobody has tried.
+In December 2026, with automatic tests. "Not tested" does not mean that it fails, only that nobody has tried.
 
 | | Tested | Not tested |
 | --- | --- | --- |
 | Moodle | 5.0.12 and 5.3.2 | 5.1, 5.2 |
 | PHP | 8.3 | 8.2, 8.4 |
-| Database | MariaDB 11.4 | MySQL, PostgreSQL |
-| Browser | Firefox 162 with Moodle 5.3, Chromium 156 with Moodle 5.0, both on Linux | Safari, Edge, Chrome on Windows and macOS |
+| Database | MariaDB 11.4, PostgreSQL 17 | MySQL |
+| Browser | Firefox 162 with Moodle 5.3, Chromium 156 with Moodle 5.0 and 5.3, both on Linux | Safari, Edge, Chrome on Windows and macOS |
 | Device | Windows of the size of a computer and of a phone | Real phones and tablets, the Moodle app |
 | Theme | Kenda and Boost | All others |
+
+## Quality
+
+| What | How much (version 0.1.1) |
+| --- | --- |
+| Unit tests | 5 tests with 21 checks, on Moodle 5.0 and 5.3 with PostgreSQL |
+| Browser tests | 2 scenarios with 28 steps in Chrome, on Moodle 5.0 and 5.3 |
+
+Not tested: real phones, MySQL. These numbers do not replace a trial on your own site. The [test plan](docs/TEST_PLAN.md) says how to repeat the tests.
 
 ## Installation
 
