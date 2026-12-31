@@ -8,7 +8,7 @@ button next to each name opens a message.
 Kenda is a hobby project, inspired by watching a little kid navigate a Moodle LMS. Version 0.1.1 is a development version and
 **not ready for production**.
 
-![Figure 1. A course with groups A and B and three teachers. A student in group A sees Field and Okafor, a student in group B sees Okafor and Winter. Both see the same office hours.](docs/images/figure-1.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/figure-1-dark.svg"><img src="docs/images/figure-1-light.svg" width="100%" alt="Figure 1. A course with groups A and B and three teachers. Field belongs to group A, Winter to group B, Okafor to both. A student in group A sees Field and Okafor, a student in group B sees Okafor and Winter. Both see the same text with office hours."></picture>
 
 *Figure 1. With separate groups, students see the teachers of their own group. The office hours are the same for all.*
 
@@ -26,13 +26,7 @@ Kenda is a hobby project, inspired by watching a little kid navigate a Moodle LM
 
 ## Rules
 
-| Question | Rule |
-|:--|:--|
-| Who is listed? | People who can see all grades of the course |
-| How many? | One to five; three if nothing is set |
-| Who is left out? | Suspended people, and the person who is looking |
-| When is there a button? | When the site allows a message to this person |
-| When is "Online now" shown? | When the site and the person allow it |
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/table-rules-dark.svg"><img src="docs/images/table-rules-light.svg" width="100%" alt="Who is listed? People who can see all grades of the course. How many? One to five; three if nothing is set. Who is left out? Suspended people, and the person who is looking. When is there a button? When the site allows a message to this person. When is &quot;Online now&quot; shown? When the site and the person allow it."></picture>
 
 Teachers write the office hours as plain text in the settings of the block, for example "Tuesday, 10:00 to 12:00, room 204".
 
