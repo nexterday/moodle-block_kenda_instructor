@@ -2,38 +2,63 @@
 
 A block for Moodle that shows who teaches a course and how to reach them.
 
-Students with a question need to know whom to ask, and when. This block names the teachers of the course and shows their office hours. A
-button next to each name opens a message.
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/overview-dark.svg"><img src="docs/images/overview-light.svg" width="100%" alt="Without the block, a course is a crowd of people, and a student does not know whom to ask and when. With the block, the student sees two teachers, Jonas Field and Mara Winter, each with a button to write a message, and the office hours: Tuesday, 10:00 to 12:00, room 204."></picture>
+
+Students see it beside a course and its activities. Teachers write the office hours once; the names come from the course.
 
 Kenda is a hobby project, inspired by watching a little kid navigate a Moodle LMS. Version 0.1.1 is a development version and
 **not ready for production**.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/figure-1-dark.svg"><img src="docs/images/figure-1-light.svg" width="100%" alt="Figure 1. A course with groups A and B and three teachers. Field belongs to group A, Winter to group B, Okafor to both. A student in group A sees Field and Okafor, a student in group B sees Okafor and Winter. Both see the same text with office hours."></picture>
-
-*Figure 1. With separate groups, students see the teachers of their own group. The office hours are the same for all.*
-
 > [!IMPORTANT]
-> **Which plugins are needed.** This block needs the [Kenda theme](https://github.com/nexterday/moodle-theme_kenda)
-> (`theme_kenda`) and the [Kenda engine](https://github.com/nexterday/moodle-local_kenda) (`local_kenda`). The theme must be
-> installed, but the site may use another one. The blocks [Next step](https://github.com/nexterday/moodle-block_kenda_nextup) and
-> [Quick links](https://github.com/nexterday/moodle-block_kenda_vault) are optional.
+> **Which plugins are needed.** This block needs two others: the [Kenda theme](https://github.com/nexterday/moodle-theme_kenda)
+> (`theme_kenda`), which finds the teachers of a course, and the
+> [Kenda engine](https://github.com/nexterday/moodle-local_kenda) (`local_kenda`), which adds presets, a list of work to grade and an inbox. The theme
+> must be installed, but the site may use another one.
+>
+> The other two blocks are optional: [Next step](https://github.com/nexterday/moodle-block_kenda_nextup) shows what to do next in the course, [Quick links](https://github.com/nexterday/moodle-block_kenda_vault) leads to places such as the library.
 
-## What students see
+## What happens when ...
+
+Three cases with the same teachers: Field, Okafor and Winter. All people are made up.
+
+### ... the course has groups?
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/scene-1-dark.svg"><img src="docs/images/scene-1-light.svg" width="100%" alt="Three steps. Lena is in group A and sees the teachers Field, group A, and Okafor, both groups. She moves to group B. Now she sees Okafor and Winter, group B, and Field is no longer listed."></picture>
+
+**Teacher:** sets the course to separate groups. Without this setting, students see the teachers of all groups. A teacher without a
+group is shown to everybody. The office hours are one text for all groups.
+
+### ... a teacher leaves the course?
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/scene-2-dark.svg"><img src="docs/images/scene-2-light.svg" width="100%" alt="Three steps. The block lists Field, Okafor and Winter, and the office hours name Field. The enrolment of Field ends. The name Field is gone from the list, but the text with the office hours still names Field and has to be changed by hand."></picture>
+
+**Teacher:** corrects the office hours in the settings of the block. The names need no care.
+
+### ... a teacher does not want messages from students?
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/scene-3-dark.svg"><img src="docs/images/scene-3-light.svg" width="100%" alt="Three steps. Field and Winter both have a button for messages. Winter chooses in Moodle that only contacts may write. The button beside Winter is gone, and the name and the office hours stay."></picture>
+
+**Teacher:** decides this in the own message preferences. If the site has messaging turned off, nobody has a button.
+
+## On the page
 
 ![The block with two teachers, their message buttons and the office hours](docs/screenshots/block.png)
 
-*Figure 2. The block in a course. The people are made up.*
+*The office hours are plain text, for example "Tuesday, 10:00 to 12:00, room 204".*
 
-## Rules
+## Who is listed
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/table-rules-dark.svg"><img src="docs/images/table-rules-light.svg" width="100%" alt="Who is listed? People who can see all grades of the course. How many? One to five; three if nothing is set. Who is left out? Suspended people, and the person who is looking. When is there a button? When the site allows a message to this person. When is &quot;Online now&quot; shown? When the site and the person allow it."></picture>
+- People who can see all grades of the course. This is a right, not the name of a role.
+- One to five of them; three if nothing is set.
+- Not the person who is looking, and nobody who is suspended.
 
-Teachers write the office hours as plain text in the settings of the block, for example "Tuesday, 10:00 to 12:00, room 204".
+*Online now* appears beside a name only when the site and the person allow it.
 
-## Scope
+## What it cannot do
 
-All teachers of a course share one text with office hours. The block does not read a calendar and offers no booking. It can be added
-to courses and activities, once on each page. By default, teachers and managers may add it.
+- **Office hours of single people.** All teachers of a course share one text.
+- **Bookings.** The block does not read a calendar, and no appointment can be made.
+- **The dashboard.** It can be added to courses and activities, once on each page.
 
 ## Evidence
 
@@ -43,18 +68,26 @@ Kenda theme and with Boost; other themes were not tried.
 Not tested: Moodle 5.1 and 5.2, MySQL, Safari, real phones. Try it on a copy of your site first. The
 [test plan](docs/TEST_PLAN.md) says how to repeat the tests.
 
-## Operation
+## Set it up
 
 The block needs Moodle 5.0 to 5.3 and PHP 8.2 or later.
 
 1. Install the Kenda theme, then the Kenda engine.
 2. Copy this plugin to `blocks/kenda_instructor` (`public/blocks/kenda_instructor` from Moodle 5.1).
 3. Open **Site administration > Notifications** and follow the steps.
+4. In a course, turn editing on, add the block **Your teachers**, and write the office hours.
 
-The block stores no data about people. The office hours are part of its settings and of course backups.
+By default, teachers and managers may add it. The block stores no data about people. The office hours are part of its settings and of course
+backups.
 
-Further reading: [changes](CHANGELOG.md), [upgrading](UPGRADING.md), [support](SUPPORT.md), [contributing](CONTRIBUTING.md).
-Please report security problems as described in the [security policy](SECURITY.md).
+## Read more
+
+| You want to | Page |
+|:--|:--|
+| Repeat the tests | [Test plan](docs/TEST_PLAN.md) |
+| Install a new version | [Upgrading](UPGRADING.md), [changes](CHANGELOG.md) |
+| Ask for help or take part | [Support](SUPPORT.md), [contributing](CONTRIBUTING.md) |
+| Report a security problem | [Security policy](SECURITY.md) |
 
 ## Colophon
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. Lena is in group A and sees the teachers Field, group A, and Okafor, both groups. She moves to group B. Now she sees Okafor and Winter, group B, and Field is no longer listed.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="16" y="4" width="222" height="24" fill="#0d1117"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">1 Lena is in group A</text>
+<circle cx="33" cy="60" r="5.1" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/><path d="M23.6 76.2a9.3 8.5 0 0 1 18.7 0z" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/>
+<text x="56" y="70" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Field</text>
+<text x="268" y="70" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end" xml:space="preserve">group A</text>
+<circle cx="33" cy="97" r="5.1" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/><path d="M23.6 113.2a9.3 8.5 0 0 1 18.7 0z" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/>
+<text x="56" y="107" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Okafor</text>
+<text x="268" y="107" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end" xml:space="preserve">both groups</text>
+<path d="M24 144H268" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="20" y="177" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">Tue 10:00, room 204</text>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">She sees the teachers of</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">her own group.</text>
+<path d="M303 147l-12-9v18z" fill="#9198a1"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="322" y="4" width="212" height="24" fill="#0d1117"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">2 she changes group</text>
+<circle cx="450" cy="66" r="7.2" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/><path d="M436.8 88.8a13.2 12.0 0 0 1 26.4 0z" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/>
+<text x="450" y="112" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" xml:space="preserve">Lena</text>
+<rect x="326" y="130" width="96" height="38" rx="4" fill="none" stroke="#6e7681" stroke-width="2.2"/>
+<text x="374" y="154" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">group A</text>
+<rect x="478" y="130" width="96" height="38" rx="4" fill="none" stroke="#5eead4" stroke-width="2.2"/>
+<text x="526" y="154" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" xml:space="preserve">group B</text>
+<path d="M426 149H462" fill="none" stroke="#5eead4" stroke-width="3"/>
+<path d="M474 149l-13-8v16z" fill="#5eead4"/>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">A teacher moves her in</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Moodle, as always.</text>
+<path d="M609 147l-12-9v18z" fill="#9198a1"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="628" y="4" width="212" height="24" fill="#0d1117"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">3 now it is group B</text>
+<path d="M636 70H880" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<circle cx="645" cy="97" r="5.1" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/><path d="M635.6 113.2a9.3 8.5 0 0 1 18.7 0z" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/>
+<text x="668" y="107" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Okafor</text>
+<text x="880" y="107" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end" xml:space="preserve">both groups</text>
+<circle cx="645" cy="134" r="5.1" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/><path d="M635.6 150.2a9.3 8.5 0 0 1 18.7 0z" fill="#5eead4" stroke="#5eead4" stroke-width="2.4"/>
+<text x="668" y="144" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Winter</text>
+<text x="880" y="144" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end" xml:space="preserve">group B</text>
+<text x="632" y="177" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">Tue 10:00, room 204</text>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">The list is right without</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">a change in the block.</text>
+</g>
+</svg>
