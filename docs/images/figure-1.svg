@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="t">
+<title id="t">A course with separate groups A and B and three teachers. A student of group A sees Field and Okafor. A student of group B sees Okafor and Winter. The office hours are the same for both.</title>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#1d1b18" stroke-width=".9"/></pattern></defs>
+<rect width="900" height="390" fill="#fbf9f3"/>
+<g font-family="Georgia,'Times New Roman',serif" fill="#1d1b18">
+<text x="24" y="36" font-size="20" font-style="italic">student in group A sees</text>
+<text x="450" y="36" font-size="20" text-anchor="middle" font-style="italic">the course</text>
+<text x="876" y="36" font-size="20" text-anchor="end" font-style="italic">student in group B sees</text>
+<rect x="330" y="56" width="240" height="230" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<path d="M450 56V286" fill="none" stroke="#1d1b18" stroke-width="1.1" stroke-dasharray="12 4 3 4"/>
+<text x="344" y="84" font-size="22">A</text>
+<text x="556" y="84" font-size="22" text-anchor="end">B</text>
+<path d="M372 116H266" fill="none" stroke="#1d1b18" stroke-width="1.1"/>
+<path d="M258 116L269 111.5L269 120.5z" fill="#1d1b18"/>
+<circle cx="390" cy="116" r="18" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="390" cy="112" r="5.5" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M380 128a10 9 0 0 1 20 0" fill="none" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M432 176H266" fill="none" stroke="#1d1b18" stroke-width="1.1"/>
+<path d="M258 176L269 171.5L269 180.5z" fill="#1d1b18"/>
+<path d="M468 176H634" fill="none" stroke="#1d1b18" stroke-width="1.1"/>
+<path d="M642 176L631 171.5L631 180.5z" fill="#1d1b18"/>
+<circle cx="450" cy="176" r="18" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="450" cy="172" r="5.5" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M440 188a10 9 0 0 1 20 0" fill="none" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M528 236H634" fill="none" stroke="#1d1b18" stroke-width="1.1"/>
+<path d="M642 236L631 231.5L631 240.5z" fill="#1d1b18"/>
+<circle cx="510" cy="236" r="18" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="510" cy="232" r="5.5" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M500 248a10 9 0 0 1 20 0" fill="none" stroke="#1d1b18" stroke-width="1.2"/>
+<rect x="24" y="56" width="232" height="230" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="60" cy="116" r="18" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="60" cy="112" r="5.5" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M50 128a10 9 0 0 1 20 0" fill="none" stroke="#1d1b18" stroke-width="1.2"/>
+<text x="92" y="124" font-size="23">Field</text>
+<circle cx="60" cy="176" r="18" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="60" cy="172" r="5.5" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M50 188a10 9 0 0 1 20 0" fill="none" stroke="#1d1b18" stroke-width="1.2"/>
+<text x="92" y="184" font-size="23">Okafor</text>
+<rect x="644" y="56" width="232" height="230" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="680" cy="176" r="18" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="680" cy="172" r="5.5" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M670 188a10 9 0 0 1 20 0" fill="none" stroke="#1d1b18" stroke-width="1.2"/>
+<text x="712" y="184" font-size="23">Okafor</text>
+<circle cx="680" cy="236" r="18" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<circle cx="680" cy="232" r="5.5" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.2"/>
+<path d="M670 248a10 9 0 0 1 20 0" fill="none" stroke="#1d1b18" stroke-width="1.2"/>
+<text x="712" y="244" font-size="23">Winter</text>
+<path d="M140 286V336H290M760 286V336H610" fill="none" stroke="#a3241c" stroke-width="1.6"/>
+<path d="M140 287L135.5 298L144.5 298z" fill="#a3241c"/>
+<path d="M760 287L755.5 298L764.5 298z" fill="#a3241c"/>
+<rect x="290" y="312" width="320" height="48" fill="#fbf9f3" stroke="#a3241c" stroke-width="1.6"/>
+<text x="450" y="343" font-size="22" text-anchor="middle" fill="#a3241c">one text with office hours</text>
+</g>
+</svg>
